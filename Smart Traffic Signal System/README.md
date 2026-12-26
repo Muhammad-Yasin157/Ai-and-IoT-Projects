@@ -82,4 +82,3 @@ All-red phase, timestamped logging, traffic forecasting with AI and a pedestrian
 | Inam Ullah | ME-23156 |
 | Muhammad Yasin | ME-23157 |
 
-The report includes a declaration of generative AI use.
